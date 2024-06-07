@@ -1,1 +1,2 @@
-CBHXCREAM
+Feeling the heat and craving for some ice cream? Not sure what to do in your free time? Try our ice cream search challenge! CBHXCREAM is a cool challenge specially designed for summer and a leisure and entertainment activity for killing time. Find the few ice creams we need among many. Of course, the difficulty of the challenge is up to you to choose. Embrace this refreshing experience.
+![Simulator Screenshot - iPhone 8 Plus - 2024-06-07 at 09 30 41](https://github.com/weqrewqre/CBHXCREAM/assets/157354431/1591ec8a-24eb-45ff-a317-e2383602c9a6)
